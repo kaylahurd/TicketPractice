@@ -16,6 +16,7 @@
 /Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/TicketApi.csproj.CoreCompileInputs.cache
 /Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/TicketApi.MvcApplicationPartsAssemblyInfo.cs
 /Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/TicketApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/TicketApi.sourcelink.json
 /Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/kaylahurd/TicketApiPractice/TicketApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
